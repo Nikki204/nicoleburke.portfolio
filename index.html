@@ -3,32 +3,114 @@
 <head>
 <title>Nicole Burke | Web Developer</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <style>
+
 body{
-font-family: Arial;
-margin:40px;
-background:#f5f5f5;
+font-family:'Inter',sans-serif;
+background:#f4f7fb;
+margin:0;
+padding:50px 20px;
+color:#1f2937;
 }
 
 .container{
-max-width:800px;
+max-width:900px;
 margin:auto;
 background:white;
-padding:30px;
-border-radius:10px;
-box-shadow:0 0 10px rgba(0,0,0,0.1);
+padding:50px;
+border-radius:14px;
+box-shadow:0 12px 30px rgba(0,0,0,0.08);
+}
+
+header{
+border-bottom:2px solid #e5e7eb;
+padding-bottom:20px;
+margin-bottom:30px;
 }
 
 h1{
-color:#333;
+margin:0;
+font-size:36px;
+color:#1e3a8a;
+}
+
+.subtitle{
+margin-top:6px;
+color:#4b5563;
+}
+
+h2{
+margin-top:40px;
+margin-bottom:15px;
+font-size:20px;
+border-left:4px solid #2563eb;
+padding-left:10px;
 }
 
 .project{
 margin-top:20px;
-padding:15px;
-border-left:4px solid #4CAF50;
-background:#fafafa;
+padding:22px;
+border-radius:10px;
+background:#fafbff;
+border:1px solid #e5e7eb;
 }
+
+.project h3{
+margin-top:0;
+}
+
+.project a{
+display:inline-block;
+margin-top:10px;
+color:#2563eb;
+text-decoration:none;
+font-weight:600;
+}
+
+.project a:hover{
+text-decoration:underline;
+}
+
+.image-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:14px;
+margin-top:15px;
+}
+
+.image-grid img{
+width:100%;
+border-radius:8px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.skills{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:10px;
+}
+
+.skill{
+background:#e8efff;
+color:#1e3a8a;
+padding:7px 14px;
+border-radius:20px;
+font-size:14px;
+font-weight:500;
+}
+
+.contact a{
+color:#2563eb;
+text-decoration:none;
+}
+
+.contact a:hover{
+text-decoration:underline;
+}
+
 </style>
 </head>
 
@@ -36,40 +118,72 @@ background:#fafafa;
 
 <div class="container">
 
+<header>
 <h1>Nicole Burke</h1>
-<p>Computer Science student and aspiring Web Developer based in Belize.</p>
+<p class="subtitle">Computer Information Systems Student | Web Developer</p>
+</header>
 
-<h2>About Me</h2>
 <p>
-I am currently pursuing an Associate’s Degree in Computer Science at St. John's College Junior College.
-I enjoy building simple, user-friendly websites and learning more about web development.
+Hello! I am a Computer Information Systems student at St. John’s College Junior College with an interest in web development and building clean, user-friendly web applications.
 </p>
 
 <h2>Projects</h2>
 
 <div class="project">
+
 <h3>TN Web Studios</h3>
-<p>A small web design platform showcasing website services and digital solutions.</p>
-  
+
+<p>
+A web design platform created to showcase website services and digital solutions for clients. 
+This personal project focuses on layout structure, UI design, and responsive web development.
+</p>
+
+<a href="https://tnwebstudios.ct.ws/" target="_blank">View Website</a>
+
 </div>
 
+
 <div class="project">
+
 <h3>Tourism Tome</h3>
-<p>A tourism platform project that allows users to explore destinations, compare tours, and view travel options.</p>
+
+<p>
+Tourism Tome is a tourism platform currently in development that allows users to explore destinations, compare tours, and view travel options similar to TripAdvisor.
+This project is still in progress, but will have a modern, responsive design, along with numerous features like booking, payment processing, language translation, and user reviews.
+</p>
+
+<div class="image-grid">
+<img src="tourism1.png">
+<img src="tourism2.png">
+<img src="tourism3.png">
+<img src="tourism4.png">
+<img src="tourism5.png">
+<img src="tourism6.png">
 </div>
+
+</div>
+
 
 <h2>Skills</h2>
 
-<ul>
-<li>HTML</li>
-<li>CSS</li>
-<li>JavaScript</li>
-<li>Python</li>
-</ul>
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Python</div>
+<div class="skill">Flask</div>
+
+</div>
+
 
 <h2>Contact</h2>
 
+<div class="contact">
 <p>Email: burkenicole659@gmail.com</p>
+<p>Number: (501) 655-5733</p>
+<p>GitHub: <a href="https://github.com/Nikki204" target="_blank">github.com/Nikki204</a></p>
+</div>
 
 </div>
 
